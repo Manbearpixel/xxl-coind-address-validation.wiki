@@ -7,7 +7,7 @@ This feature is only available to addresses that you control both the public and
 You can sign a message through your *coin GUI Wallet or via the terminal / command line. Both processes will be demonstrated below.
 
 ## Binary Process Message Signing
-The steps below should be done within your terminal / command line as you'll be interfacing directly with your running *coind node process. The examples below are done using `obsidiand` which is the binary process or "headless" wallet.
+The steps below should be done within your terminal / command line as you'll be interfacing directly with your running *coind node process. The examples below are done using `obsidiand` which is the binary process or "headless" wallet. The command is used like so: `signmessage <coinaddress> <message>`.
 
 ```
 user@127.0.0.1: obsidiand signmessage XEGqtz71fQwmCMgtL37BSt6RwB3crNp6JF secret
